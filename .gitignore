@@ -1,0 +1,26 @@
+# Root gitignore
+node_modules/
+.next/
+out/
+build/
+dist/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+.env/
+bin/
+lib/
+lib64/
+share/
+*.bak
+*.swp
+*.log
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,20 @@
+{
+  "name": "unified-mental-health-project",
+  "version": "1.0.0",
+  "description": "Unified Mental Health Assessment and Voice Emotion Recognition Project",
+  "main": "index.js",
+  "scripts": {
+    "install:all": "npm install && cd mental-health-assessment-app && npm install && cd ../voice-emotion-recognition-main && pip install -r requirements.txt",
+    "dev:web": "cd mental-health-assessment-app && npm run dev",
+    "dev:voice": "cd voice-emotion-recognition-main && python -m uvicorn api:app --reload --host 127.0.0.1 --port 8000",
+    "live:voice": "cd voice-emotion-recognition-main && python live_emotion_recognition.py",
+    "start": "concurrently \"npm run dev:web\" \"npm run dev:voice\"",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
